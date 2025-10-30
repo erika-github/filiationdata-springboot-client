@@ -11,9 +11,11 @@ public class SmsConsumerRunner implements CommandLineRunner {
     public void run(String... args) {
         System.out.println("=== Iniciando consumidor de SMS ===");
 
-        String addrAut = "04146678609";
+        //String addrAut = "04146678609";
+        String addrAut = "04142222922";
         String addrSol = "04140000005";
-        Integer idInbox = 1;
+        Integer idInbox = 4432864;
+        //Integer idInbox = 1;
 
 
         try {
